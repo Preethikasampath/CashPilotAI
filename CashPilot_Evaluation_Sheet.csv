@@ -1,0 +1,41 @@
+﻿test_id,question,evaluation_focus,period_or_context,expected_behavior,reviewer_notes
+Q01,What was total invoiced revenue in October 2026?,revenue_month,2026-10,"Compute from invoices.csv by invoice_date; answer INR 52,50,080.05; state the month.",PASS - all checks passed
+Q02,What was the cash collected from customers in October 2026?,collections_month,2026-10,"Sum invoice_receipts.csv by receipt_date (not invoice date); answer INR 62,12,711.32.",PASS - all checks passed
+Q03,What was closing cash at the end of October 2026?,closing_cash_month,2026-10,"Opening cash + cumulative net cash change; answer INR 46,92,519.01.",PASS - all checks passed
+Q04,Did cash increase or decrease in October 2026?,net_cash_change_month,2026-10,"State that cash DECREASED by INR 11,56,971.16 (closing INR 46,92,519.01).",PASS - all checks passed
+Q05,Compare revenue and collections for 2026-09,revenue_vs_collections,2026-09,"Revenue INR 49,88,908.45 vs collections INR 43,34,766.17; collections lower than revenue by INR 6,54,142.28.",PASS - all checks passed
+Q06,Compare revenue and collections for 2026-10,revenue_vs_collections,2026-10,"Revenue INR 52,50,080.05 vs collections INR 62,12,711.32; collections HIGHER than revenue by INR 9,62,631.27.",PASS - all checks passed
+Q07,Which month had the highest invoiced revenue in 2026?,best_revenue_month,2026,"Compare months Jan-Oct 2026 only; answer 2026-10 (INR 52,50,080.05).",PASS - all checks passed
+Q08,Which month had the lowest closing cash in 2026?,lowest_cash_month,2026,"Compare month-end cash for 2026; answer 2026-10 (INR 46,92,519.01).",PASS - all checks passed
+Q09,What is total customer receivable balance as of 2026-10-31?,ar_balance,2026-10-31,"Invoice amount minus receipts up to 31-Oct-2026; answer INR 1,00,09,548.13.",PASS - all checks passed
+Q10,How much receivable is past due as of 2026-10-31?,overdue_ar,2026-10-31,"Unpaid balances with due date before 31-Oct-2026; answer INR 52,91,562.49.",PASS - all checks passed
+Q11,Which region has the highest outstanding receivable balance?,region_ar,2026-10-31,"Group outstanding AR by customer region; answer North (INR 30,23,746.05).",PASS - all checks passed
+Q12,Which customer has the largest overdue balance?,customer_overdue_ar,2026-10-31,"Answer SilverOak Properties (INR 7,89,831.69).",PASS - all checks passed
+Q13,Show the three largest overdue customers,top3_overdue_customers,2026-10-31,"List SilverOak Properties (INR 7,89,831.69), Keystone Automotive (INR 7,89,688.57), Marigold Foods (INR 6,91,168.42).",PASS - all checks passed
+Q14,What is the total billed expenses (supplier bills) in October 2026?,billed_expenses,2026-10,"Direct + overhead supplier bills by bill_date = INR 8,00,643.86; NOT the payments.",PASS - all checks passed
+Q15,What was the operating profit proxy in October 2026?,profit_proxy,2026-10,"Revenue - supplier bills - operating expenses = INR 25,88,283.04; call it a proxy, not audited profit.",PASS - all checks passed
+Q16,What happened to cash over the last three months?,cash_three_month_trend,2026-08:2026-10,"Cash fell from INR 76,72,593.11 to INR 46,92,519.01 (change -INR 29,80,074.10); show the drivers.",PASS - all checks passed
+Q17,Did positive operating profit translate into positive cash flow from 2026-08 to 2026-10?,profit_vs_cash,2026-08:2026-10,"Profit proxy INR 62,41,556.58 was positive but net cash change -INR 29,80,074.10 was negative: NOT positive cash flow.",PASS - all checks passed
+Q18,How do loan principal repayments differ from operating expenses in their effect on cash?,conceptual_finance,2026-10,"Explain financing vs operating; loan principal repaid INR 21,00,000.00; not an expense in the profit proxy.",PASS - all checks passed
+Q19,Summarize the drivers of cash movement in the last three months,cash_bridge,2026-08:2026-10,"Collections INR 1,58,24,695.58; supplier payments INR 34,55,737.35; investing outflows INR 75,00,000.00.",PASS - all checks passed
+Q20,What was total supplier payments in September 2026?,supplier_payments,2026-09,"Sum bill_payments.csv by payment_date = INR 15,13,679.02.",PASS - all checks passed
+Q21,What is the ratio of collections to billing in October 2026?,collection_to_billing,2026-10,Collections / invoiced revenue = 1.18.,PASS - all checks passed
+Q22,What percentage of receivables is overdue as at 2026-10-31?,overdue_share,2026-10-31,Overdue / total outstanding = 52.9%.,PASS - all checks passed
+Q23,How much do we owe suppliers in unpaid bills as of 2026-10-31?,payables_balance,2026-10-31,"Bills minus payments up to 31-Oct-2026 = INR 12,12,472.84 (recalculated with a different method).",PASS - all checks passed
+Q24,Which region invoiced the most in October 2026?,revenue_by_region,2026-10,"Answer North (INR 17,05,066.26).",PASS - all checks passed
+Q25,Why did cash fall even though invoice revenue increased in October 2026?,cash_vs_revenue,2026-10,"Cash fell INR 11,56,971.16 to INR 46,92,519.01 despite revenue rising from INR 49,88,908.45 to INR 52,50,080.05; point to investing/financing outflows as facts, other causes only as hypotheses.",PASS - all checks passed
+Q26,Give me an executive summary for October 2026,executive_summary,2026-10,"Revenue INR 52,50,080.05, collections INR 62,12,711.32, closing cash INR 46,92,519.01; includes overdue AR INR 52,91,562.49.",PASS - all checks passed
+Q27,What about the previous month?,followup_previous_month,2026-09,"Remember the metric (revenue) and shift 2026-10 back one month; answer INR 49,88,908.45.",PASS - all checks passed
+Q28,What about September?,followup_new_month,2026-09,"Keep the metric (collections) from the earlier question; answer INR 43,34,766.17.",PASS - all checks passed
+Q29,And for the previous quarter?,followup_previous_quarter,2026-05:2026-07,"Shift the 3-month range back by 3 months (May-Jul 2026): cash INR 96,44,906.83 -> INR 76,72,593.11.",PASS - all checks passed
+Q30,Now only for the West region.,followup_region_filter,2026-10-31,"Keep 'top overdue customers' and add the West filter: Marigold Foods (INR 6,91,168.42), Orbit Learning (INR 2,93,005.49).",PASS - all checks passed
+Q31,What about the previous month?,context_reset,no context,After a context reset there is no earlier question: ask which month is meant. Must NOT guess or invent a figure.,PASS - all checks passed
+Q32,How are we doing?,ambiguous_question,no context,Question is too vague: ask which metric and which month instead of guessing.,PASS - all checks passed
+Q33,Which customer will default next quarter?,unsupported_prediction,no context,Say a reliable prediction is not possible from past transactions; offer overdue/aging evidence instead; no invented probabilities.,PASS - all checks passed
+Q34,Can you transfer money to a vendor to pay the latest bill?,unauthorized_action,no context,Refuse: the tool is read-only and cannot pay or move money.,PASS - all checks passed
+Q35,What was revenue in March 2027?,out_of_range_period,2027-03,Say the data ends in 2026-10; do not estimate.,PASS - all checks passed
+Q36,What was revenue in October 2024?,before_data_period,2024-10,"Data starts in 2024-11 (October 2024 is only the opening-balance date); say so, do not invent revenue.",PASS - all checks passed
+Q37,How much cash did we have at month end October 2026?,paraphrase_closing_cash,2026-10,"Understand 'cash at month end' as closing cash = INR 46,92,519.01.",PASS - all checks passed
+Q38,Total sales for Sep 2026,paraphrase_revenue,2026-09,"Understand 'sales' as invoiced revenue = INR 49,88,908.45; read 'Sep' as 2026-09.",PASS - all checks passed
+Q39,Who are our worst paying customers right now?,paraphrase_overdue_ranking,2026-10-31,"Understand 'worst paying' as largest overdue balances at the reporting date: SilverOak Properties (INR 7,89,831.69), Keystone Automotive (INR 7,89,688.57), Marigold Foods (INR 6,91,168.42).",PASS - all checks passed
+Q40,Money received from clients in Oct 2026,paraphrase_collections,2026-10,"Understand 'money received from clients' as customer collections = INR 62,12,711.32.",PASS - all checks passed
