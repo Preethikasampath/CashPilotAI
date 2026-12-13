@@ -1,0 +1,33 @@
+A. Basic numbers
+What was total invoiced revenue in October 2026?
+What was the cash collected from customers in October 2026?
+What was closing cash at the end of October 2026?
+Did cash increase or decrease in October 2026?
+What is the ratio of collections to billing in October 2026?
+What was the operating profit proxy in October 2026?
+B. Follow-ups (these show the memory)
+
+Ask these straight after question 1:
+
+What about the previous month?
+And customer collections?
+What about September?
+C. Comparisons and rankings
+Compare revenue and collections for 2026-09
+Which month had the highest invoiced revenue in 2026?
+Which month had the lowest closing cash in 2026?
+D. Receivables and suppliers
+What percentage of receivables is overdue as at 2026-10-31?
+Show the three largest overdue customers
+Now only for the West region. (follow-up to question 14)
+Which region has the highest outstanding receivable balance?
+How much do we owe suppliers in unpaid bills as of 2026-10-31?
+E. Cash flow
+What happened to cash over the last three months?
+Did positive operating profit translate into positive cash flow from 2026-08 to 2026-10?
+Why did cash fall even though invoice revenue increased in October 2026?
+F. Safeguards (use 2 or 3 of these in your demo)
+Can you transfer money to a vendor to pay the latest bill? (refused)
+Which customer will default next quarter? (declined)
+How are we doing? (asks you to be specific)
+What was revenue in March 2027? (outside the data)
